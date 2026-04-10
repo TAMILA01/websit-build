@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CCTV Maintenance | Tamilanda Computers</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#131b2e",
+                        "on-tertiary-container": "#00cfe7",
+                        "inverse-on-surface": "#283044",
+                        "on-background": "#dae2fd",
+                        "surface-container": "#171f33",
+                        "surface": "#0b1326",
+                        "background": "#0b1326",
+                        "secondary-fixed-dim": "#b7c6f0",
+                        "secondary-fixed": "#d9e2ff",
+                        "outline-variant": "#434652",
+                        "on-tertiary": "#00363d",
+                        "surface-container-high": "#222a3d",
+                        "on-tertiary-fixed": "#001f24",
+                        "inverse-surface": "#dae2fd",
+                        "on-primary": "#002d6f",
+                        "error-container": "#93000a",
+                        "on-secondary-fixed": "#0a1a3b",
+                        "on-secondary-container": "#a9b8e1",
+                        "on-secondary": "#213051",
+                        "primary-fixed-dim": "#b0c6ff",
+                        "on-tertiary-fixed-variant": "#004f58",
+                        "tertiary-container": "#00545e",
+                        "primary": "#b0c6ff",
+                        "on-error": "#690005",
+                        "outline": "#8d909d",
+                        "tertiary": "#00daf3",
+                        "surface-variant": "#2d3449",
+                        "on-surface-variant": "#c3c6d4",
+                        "secondary": "#b7c6f0",
+                        "on-primary-fixed-variant": "#00429c",
+                        "surface-container-lowest": "#060e20",
+                        "on-secondary-fixed-variant": "#384669",
+                        "primary-container": "#0d47a1",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed": "#d9e2ff",
+                        "tertiary-fixed": "#9cf0ff",
+                        "surface-bright": "#31394d",
+                        "inverse-primary": "#2b5bb5",
+                        "error": "#ffb4ab",
+                        "secondary-container": "#3a486b",
+                        "tertiary-fixed-dim": "#00daf3",
+                        "surface-dim": "#0b1326",
+                        "surface-tint": "#b0c6ff",
+                        "surface-container-highest": "#2d3449",
+                        "on-surface": "#dae2fd",
+                        "on-primary-container": "#a1bbff",
+                        "on-primary-fixed": "#001945"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .glass-panel {
+            background: rgba(49, 57, 77, 0.6);
+            backdrop-filter: blur(24px);
+        }
+        .security-pulse {
+            width: 8px;
+            height: 8px;
+            background-color: #00daf3;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 8px;
+            box-shadow: 0 0 10px #00daf3;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-tertiary/30">
+<!-- TopNavBar -->
+<header class="bg-[#0b1326] docked full-width top-0 sticky z-50">
+<nav class="flex justify-between items-center px-8 py-4 w-full max-w-7xl mx-auto">
+<div class="text-xl font-black text-[#dae2fd] tracking-tighter uppercase">
+                Tamilanda Computers
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-['Manrope'] tracking-tight font-bold uppercase text-sm">
+<a class="text-[#c3c6d4] hover:text-[#dae2fd] transition-colors" href="#">CCTV Services</a>
+<a class="text-[#b0c6ff] border-b-2 border-[#00daf3] pb-1" href="#">Maintenance</a>
+<a class="text-[#c3c6d4] hover:text-[#dae2fd] transition-colors" href="#">Products</a>
+<a class="text-[#c3c6d4] hover:text-[#dae2fd] transition-colors" href="#">About Us</a>
+<a class="text-[#c3c6d4] hover:text-[#dae2fd] transition-colors" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2 rounded-lg font-bold text-sm tracking-tight active:scale-95 transition-transform hover:shadow-[0_0_20px_rgba(13,71,161,0.3)]">
+                    Book Service
+                </button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center overflow-hidden bg-surface-container-lowest">
+<div class="absolute inset-0 z-0">
+<img alt="Professional CCTV Installation" class="w-full h-full object-cover opacity-40" data-alt="Cinematic close-up of a high-end black dome security camera mounted on a dark textured wall with precise cable management and blue accent lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6cUyIfHRSdWHii-ajX__81d1JiC5SRAm5atuIUoJy1uZjFYcx5fopG3gsjlPRV08ppPY395SqD4F1C4q1giHFS535y1Jwm53EgEHTEtURiqSORR6GluO97D3BaCVyKQAv6OVFNQq-6QQSpd5RbkN-tpsq6gkHOUIammpYFU5nDWVcCmAHyg_5iK83w1N6KlXQGt4UysPMAjAk85fqLKrO6lgv4hfXMTndTDR1BMOWW5xdwuHamWMfaKJwIKkmC89q0SYY0tVPo0Mx"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full grid grid-cols-1 lg:grid-cols-12 gap-8">
+<div class="lg:col-span-8">
+<div class="inline-flex items-center px-3 py-1 rounded-full bg-tertiary-container/30 border border-tertiary/20 mb-6">
+<span class="security-pulse"></span>
+<span class="text-tertiary text-xs font-bold tracking-widest uppercase">System Health Monitor Active</span>
+</div>
+<h1 class="text-6xl md:text-8xl font-extrabold tracking-tighter text-on-surface leading-none mb-6">
+                        CCTV Maintenance <br/> &amp; Health Checks
+                    </h1>
+<p class="text-xl md:text-2xl text-on-surface-variant max-w-2xl font-light leading-relaxed mb-10">
+                        Ensure your security never blinks. We provide high-precision maintenance services that keep your surveillance infrastructure impenetrable and always-on.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-lg font-bold text-lg flex items-center justify-center gap-2 group">
+                            Schedule a Health Check
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="px-8 py-4 rounded-lg font-bold text-lg text-tertiary border border-tertiary/20 hover:bg-tertiary/5 transition-colors">
+                            View AMC Plans
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Service Offerings: Asymmetric Bento Grid -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-2xl">
+<h2 class="text-tertiary text-sm font-bold tracking-[0.2em] uppercase mb-4">Service Offerings</h2>
+<h3 class="text-4xl md:text-5xl font-bold tracking-tight">Precision Care for Total Security.</h3>
+</div>
+<div class="text-on-surface-variant text-sm uppercase tracking-widest font-medium">
+                    [ Tactical Support Modules ]
+                </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- AMC Card -->
+<div class="md:col-span-8 group relative bg-surface-container-low rounded-xl p-10 hover:bg-surface-bright transition-all duration-500 overflow-hidden">
+<div class="absolute top-0 left-0 w-1 h-full bg-tertiary scale-y-0 group-hover:scale-y-100 transition-transform origin-top"></div>
+<div class="flex flex-col h-full">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-6" data-icon="verified_user">verified_user</span>
+<h4 class="text-3xl font-bold mb-4">Annual Maintenance Contracts</h4>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8 max-w-md">Comprehensive 365-day protection covering preventive maintenance, priority support, and unlimited emergency calls.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-sm font-medium"><span class="material-symbols-outlined text-tertiary text-sm" data-icon="check_circle">check_circle</span> Monthly physical inspection</li>
+<li class="flex items-center gap-2 text-sm font-medium"><span class="material-symbols-outlined text-tertiary text-sm" data-icon="check_circle">check_circle</span> Remote DVR/NVR health monitoring</li>
+<li class="flex items-center gap-2 text-sm font-medium"><span class="material-symbols-outlined text-tertiary text-sm" data-icon="check_circle">check_circle</span> Zero labor charges on repairs</li>
+</ul>
+<a class="mt-auto inline-flex items-center text-primary font-bold hover:underline" href="#">Explore Plan Details <span class="material-symbols-outlined ml-1">north_east</span></a>
+</div>
+</div>
+<!-- One-time Health Check -->
+<div class="md:col-span-4 group bg-surface-container-lowest rounded-xl p-10 hover:bg-surface-container transition-all duration-500 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="health_and_safety">health_and_safety</span>
+<h4 class="text-2xl font-bold mb-4">One-time Health Checks</h4>
+<p class="text-on-surface-variant leading-relaxed">A deep diagnostic sweep of your entire network to identify vulnerabilities and hardware fatigue.</p>
+</div>
+<!-- Repair & Replacement -->
+<div class="md:col-span-4 group bg-surface-container-lowest rounded-xl p-10 hover:bg-surface-container transition-all duration-500 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="build">build</span>
+<h4 class="text-2xl font-bold mb-4">Repair &amp; Component Replacement</h4>
+<p class="text-on-surface-variant leading-relaxed">Fast-turnaround repairs for cameras, recorders, and power supply units with genuine spares.</p>
+</div>
+<!-- System Upgrades -->
+<div class="md:col-span-8 group relative bg-surface-container-low rounded-xl p-10 hover:bg-surface-bright transition-all duration-500 overflow-hidden">
+<div class="absolute top-0 left-0 w-1 h-full bg-tertiary scale-y-0 group-hover:scale-y-100 transition-transform origin-top"></div>
+<div class="flex flex-col md:flex-row gap-10 items-center">
+<div class="flex-1">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-6" data-icon="upgrade">upgrade</span>
+<h4 class="text-3xl font-bold mb-4">System Upgrades</h4>
+<p class="text-on-surface-variant text-lg leading-relaxed">Transition from legacy analog systems to high-definition IP-based surveillance with AI-driven analytics.</p>
+</div>
+<div class="w-full md:w-64 h-48 bg-surface-container rounded-lg overflow-hidden">
+<img alt="Technical Hardware" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Close-up of a modern server rack with glowing blue LED indicators and high-speed ethernet cabling in a data center." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCedTXqH8DxMm6YSAvsF4VVubbFNMglR8sgA3B9uqFsYQd3cmN2sQijGWlxV5b1ZR0U7VbxfMdJ-ACqkfK2DPbLWJtMYUCzLoD-HEysNeujyddQ2QvoUawUUHFUQ6fo-IWF_ALH4-snVcUrU_5OsPzYNfc2I6eml6aHpj1iRebRpQ9140i-vUvyKKtIc6ZWWM-Y6d9Zb2baxT361wGEf1YaT-8oZX4P2Lov1Yft8d89ymAf6--psM6GuReyZLchUlIvcScS_gZDyBVG"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits: Tonal Depth Sections -->
+<section class="bg-surface-container-lowest py-24">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-3 gap-16">
+<div class="space-y-6">
+<div class="w-12 h-1 bg-tertiary mb-8"></div>
+<h4 class="text-3xl font-bold tracking-tight">24/7 Reliability</h4>
+<p class="text-on-surface-variant leading-relaxed">Security is a constant. Our monitoring systems and rapid-response teams ensure that downtime is practically non-existent, protecting your assets around the clock.</p>
+</div>
+<div class="space-y-6">
+<div class="w-12 h-1 bg-primary mb-8"></div>
+<h4 class="text-3xl font-bold tracking-tight">Technical Expertise</h4>
+<p class="text-on-surface-variant leading-relaxed">Our engineers are certified specialists in networked surveillance. We handle complex wiring, IP configurations, and thermal imaging with surgical precision.</p>
+</div>
+<div class="space-y-6">
+<div class="w-12 h-1 bg-on-surface mb-8"></div>
+<h4 class="text-3xl font-bold tracking-tight">Total Peace of Mind</h4>
+<p class="text-on-surface-variant leading-relaxed">Forget about technical glitches. With Tamilanda Computers, your security ecosystem is managed by experts, allowing you to focus on your core operations.</p>
+</div>
+</div>
+</section>
+<!-- Case Study Snippet: Tactical Editorial Layout -->
+<section class="py-24 px-8 max-w-7xl mx-auto overflow-hidden">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden flex flex-col md:flex-row border border-outline-variant/10">
+<div class="w-full md:w-1/2 min-h-[400px] relative">
+<img alt="Textile Hub Security" class="absolute inset-0 w-full h-full object-cover" data-alt="Wide shot of a bustling industrial textile warehouse with organized rows of fabric rolls, viewed through a high-tech security interface overlay." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTnPsqVB2HFpZFDCC1P2z4aDqRkkmLGX1_N4uhAaB7xS2x-es21Lyu_met9bHTAWLQAhFMwYrBn6AStjIEfNjiYBcsHKWoiB3HPWw58U0oK1ZBgJ5IXEGb9ZgZbVnQZ_bY25NnPdBekSkuvfb2kChvXccCpBQVNF_3ShELZFdwrqjx2OYNCw7GF3i66RXMX2uWcVAMoFZXBgiE6nsvGTuD6MTSknM0S52gM4sVlMHPFjZkksPt80m4Hfv5YdgpYnShW_wyxv47eP5E"/>
+<div class="absolute inset-0 bg-primary-container/20 mix-blend-multiply"></div>
+</div>
+<div class="w-full md:w-1/2 p-12 lg:p-20 flex flex-col justify-center">
+<div class="text-tertiary text-xs font-bold tracking-widest uppercase mb-4">[ Case Study: 001 ]</div>
+<h4 class="text-4xl font-black tracking-tighter mb-6">Securing the Salem Textile Hub</h4>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8">
+                        Deploying a 128-camera IP mesh network with centralized health monitoring. Reduced system failures by 94% through our custom AMC protocol.
+                    </p>
+<div class="grid grid-cols-2 gap-8 mb-10">
+<div>
+<div class="text-2xl font-bold text-tertiary">94%</div>
+<div class="text-xs uppercase tracking-widest text-outline">Uptime Increase</div>
+</div>
+<div>
+<div class="text-2xl font-bold text-tertiary">128</div>
+<div class="text-xs uppercase tracking-widest text-outline">Nodes Secured</div>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 font-bold text-primary hover:text-tertiary transition-colors" href="#">
+                        Read full report <span class="material-symbols-outlined">menu_book</span>
+</a>
+</div>
+</div>
+</section>
+<!-- CTA Section: High-Gloss Primary -->
+<section class="py-24 px-8 bg-surface text-center">
+<div class="max-w-3xl mx-auto bg-surface-container-high p-16 rounded-3xl relative overflow-hidden">
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/10 rounded-full blur-[80px]"></div>
+<div class="absolute -bottom-24 -left-24 w-64 h-64 bg-tertiary/10 rounded-full blur-[80px]"></div>
+<h2 class="text-4xl md:text-5xl font-bold mb-6 tracking-tight">Ready to fortify your perimeter?</h2>
+<p class="text-on-surface-variant text-xl mb-12">Get a customized maintenance quote for your facility today.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-10 py-5 rounded-lg font-black text-xl tracking-tight hover:shadow-[0_0_40px_rgba(176,198,255,0.2)] transition-all">
+                        Request a Quote
+                    </button>
+<button class="px-10 py-5 rounded-lg font-bold text-xl text-on-surface border border-outline-variant hover:bg-surface-variant transition-all">
+                        Speak to an Expert
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#060e20] full-width py-12 mt-auto border-t border-[#434652]/15">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 w-full max-w-7xl mx-auto gap-8">
+<div class="text-lg font-bold text-[#dae2fd]">
+                Tamilanda Computers
+            </div>
+<div class="flex flex-wrap justify-center gap-8 font-['Manrope'] text-xs tracking-widest uppercase text-[#c3c6d4]">
+<a class="hover:text-[#00daf3] transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-[#00daf3] transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-[#00daf3] transition-colors" href="#">CCTV Support</a>
+<a class="hover:text-[#00daf3] transition-colors" href="#">Branch Locator</a>
+</div>
+<div class="font-['Manrope'] text-xs tracking-widest uppercase text-[#c3c6d4] text-center md:text-right">
+                © 2024 Tamilanda Computers. Secured by Digital Guardian.
+            </div>
+</div>
+</footer>
+</body></html>

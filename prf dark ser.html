@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio &amp; Services | Tamilanda Computers</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#0d47a1",
+                    "on-primary-fixed": "#001945",
+                    "surface-variant": "#434652",
+                    "tertiary-fixed": "#d7e4ec",
+                    "inverse-primary": "#003178",
+                    "outline-variant": "#434652",
+                    "secondary": "#49d7f4",
+                    "error": "#ffb4ab",
+                    "surface": "#191c1e",
+                    "secondary-fixed-dim": "#49d7f4",
+                    "surface-container-lowest": "#0e1113",
+                    "inverse-surface": "#f7f9fb",
+                    "surface-tint": "#b0c6ff",
+                    "on-primary": "#002d6f",
+                    "surface-container-highest": "#323537",
+                    "inverse-on-surface": "#191c1e",
+                    "tertiary-fixed-dim": "#bbc8d0",
+                    "surface-container": "#212426",
+                    "secondary-fixed": "#a8edff",
+                    "on-surface": "#e1e2e4",
+                    "surface-container-high": "#2b2e30",
+                    "surface-dim": "#111416",
+                    "on-tertiary-fixed": "#111d23",
+                    "primary-fixed-dim": "#b0c6ff",
+                    "on-error": "#690005",
+                    "primary-fixed": "#d9e2ff",
+                    "on-secondary-fixed": "#001f26",
+                    "on-primary-container": "#d9e2ff",
+                    "primary": "#b0c6ff",
+                    "surface-container-low": "#191c1e",
+                    "secondary-container": "#004e5b",
+                    "on-secondary": "#00363f",
+                    "surface-bright": "#373a3c",
+                    "on-tertiary-fixed-variant": "#3c494f",
+                    "outline": "#8d9199",
+                    "on-error-container": "#ffdad6",
+                    "background": "#191c1e",
+                    "tertiary-container": "#323e44",
+                    "on-surface-variant": "#c3c6d4",
+                    "error-container": "#93000a",
+                    "on-tertiary": "#243238",
+                    "on-secondary-container": "#a8edff",
+                    "tertiary": "#bbc8d0",
+                    "on-secondary-fixed-variant": "#004e5b",
+                    "on-primary-fixed-variant": "#00429c",
+                    "on-background": "#e1e2e4",
+                    "on-tertiary-container": "#d7e4ec"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0rem",
+                    "lg": "0rem",
+                    "xl": "0rem",
+                    "full": "0rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-transition { transition: background-color 0.3s ease; }
+        .glass-nav { backdrop-filter: blur(20px); }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar Component -->
+<nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-xl font-['Manrope'] tracking-tight transition-all duration-300 ease-in-out border-b border-slate-900/50">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-slate-50">
+            Tamilanda Computers
+        </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-slate-400 font-medium hover:text-cyan-400 transition-colors" href="#">Systems</a>
+<a class="text-slate-400 font-medium hover:text-cyan-400 transition-colors" href="#">Components</a>
+<a class="text-slate-400 font-medium hover:text-cyan-400 transition-colors" href="#">Laptops</a>
+<a class="text-blue-400 font-bold border-b-2 border-blue-600 pb-1" href="#">Portfolio</a>
+<a class="text-slate-400 font-medium hover:text-cyan-400 transition-colors" href="#">Support</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400 hover:text-cyan-400 cursor-pointer transition-colors">shopping_cart</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-cyan-400 cursor-pointer transition-colors">account_circle</span>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 font-bold hover:bg-secondary transition-colors uppercase text-xs tracking-widest">Build PC</button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="px-6 py-20 max-w-7xl mx-auto">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<span class="bg-primary-container text-on-primary-container px-4 py-1 text-xs font-bold tracking-[0.2em] uppercase font-label">The Digital Guardian</span>
+<h1 class="text-7xl font-extrabold font-headline leading-[1.05] tracking-tight text-white">
+                    Precision Engineering. <br/>
+<span class="text-secondary">Secured Infrastructure.</span>
+</h1>
+<p class="text-xl text-on-surface-variant max-w-md leading-relaxed border-l-4 border-primary pl-6">
+                    Explore our portfolio of world-class IT implementations, from intricate network topologies to high-definition surveillance ecosystems.
+                </p>
+</div>
+<div class="relative">
+<div class="aspect-square bg-surface-container-highest relative z-10 border border-outline/20">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Macro close-up of a high-end server rack with glowing blue LED indicators and perfectly organized fiber optic cables in a dark room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdN01K7m9vNlSaumb_-D-pixgvPGBtGOZZ07wkv6Rkmpo24GVrYjBR-JxEjjPXTaQ54p3kHwWs2fCLO0iWennDvkwtg_9_lwYRc8JPFvyTinshovmKfgilf0tEBgcxucdbCnMUoC48xqGRpOGFHmsitqZRA3jmjj0iZcY37Zx5ZKWVuhr84F6uRmTgUuHh7WN3GvZMXGqmSPkm3Vu9kFnJWf9-EkB08YuqRqyrsrSw08i4httjK8e6H5Cj_227M1Cj6wfdVtiv4WjI"/>
+</div>
+<div class="absolute -bottom-10 -left-10 bg-primary text-on-primary p-10 z-20 shadow-2xl">
+<div class="text-5xl font-black font-headline">10+</div>
+<div class="text-xs font-label opacity-80 uppercase tracking-widest mt-1">Years of Expertise</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="bg-surface-container py-32">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-20">
+<h2 class="text-4xl font-extrabold font-headline text-white mb-6 uppercase tracking-tighter">Core Competencies</h2>
+<div class="w-24 h-2 bg-primary"></div>
+</div>
+<div class="grid md:grid-cols-4 gap-8">
+<!-- Service Card 1 -->
+<div class="bg-surface-container-low p-10 border border-outline-variant/10 hover:border-primary/50 transition-all duration-500 group">
+<div class="w-14 h-14 bg-primary-container flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-primary">videocam</span>
+</div>
+<h3 class="text-2xl font-bold font-headline mb-4 text-white">CCTV Maintenance</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed font-body">Comprehensive upkeep for surveillance ecosystems, ensuring 24/7 uptime and clinical clarity.</p>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-surface-container-low p-10 border border-outline-variant/10 hover:border-primary/50 transition-all duration-500 group">
+<div class="w-14 h-14 bg-primary-container flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-primary">fingerprint</span>
+</div>
+<h3 class="text-2xl font-bold font-headline mb-4 text-white">Biometric Setup</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed font-body">High-security access control systems utilizing advanced facial and fingerprint recognition tech.</p>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-surface-container-low p-10 border border-outline-variant/10 hover:border-primary/50 transition-all duration-500 group">
+<div class="w-14 h-14 bg-primary-container flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-primary">hub</span>
+</div>
+<h3 class="text-2xl font-bold font-headline mb-4 text-white">Networking Solutions</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed font-body">Enterprise-grade network architecture with low-latency fiber backbones and secure Wi-Fi 6 mesh.</p>
+</div>
+<!-- Service Card 4 -->
+<div class="bg-surface-container-low p-10 border border-outline-variant/10 hover:border-primary/50 transition-all duration-500 group">
+<div class="w-14 h-14 bg-primary-container flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-primary">memory</span>
+</div>
+<h3 class="text-2xl font-bold font-headline mb-4 text-white">Computer Repairs</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed font-body">Surgical-grade hardware diagnostics and optimization for workstations and high-end gaming PCs.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Gallery -->
+<section class="py-32 px-6 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div>
+<h2 class="text-5xl font-extrabold font-headline text-white mb-4 uppercase tracking-tighter">Project Showreel</h2>
+<p class="text-on-surface-variant border-l-4 border-secondary pl-4">Literal evidence of our "No-Compromise" installation standards.</p>
+</div>
+<button class="px-8 py-4 bg-white text-black font-black uppercase tracking-widest text-xs hover:bg-secondary hover:text-on-secondary transition-all">View Full Gallery</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 h-[900px]">
+<div class="md:col-span-8 relative group overflow-hidden bg-slate-900 border border-white/5">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Extremely neat server room wiring with blue ethernet cables organized in perfect parallel lines on a metal rack with labels" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG__qx4J2jWSVTJMn3cN1-opgAki2NeUIEOjg9yozkqQAKCduXYXk3EyglOWpxvsUN7IeMtKNVHOq_uDc2N9Yr7FD6bLYcvt1aSE7rLtlQU7XdypgUyLrxaqIeGRSlKE0VrXDnsek7eCjnz0UYUUVzdJOmIff1utWN8ip-JbtMNsqgsY9TNqXXpdrPZOuxhMydKqa4PDj6g20GRgW6tasMf7NeEkPTPiXPbTR1z0pUhME99EGZVOyh7My7MEVqceEhsO9dH_6PYvtS"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-12">
+<div class="transform translate-y-4 group-hover:translate-y-0 transition-transform">
+<span class="text-xs font-bold text-secondary mb-3 block uppercase tracking-[0.3em]">Enterprise Networking</span>
+<h4 class="text-3xl font-bold text-white uppercase font-headline">Salem Tech Park Infrastructure</h4>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 relative group overflow-hidden bg-slate-900 border border-white/5">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Wide angle view of a modern security operations center with multiple monitors showing grid views of surveillance cameras" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGYpM2s74pEQ8dR7mM06JunVAq6bydrcJpnzkLNvQrgXAOznX3ljfuX1JbsNMLbERxPsMClaB6KIeOsq46BJfNStYUULMYu9ECqdbgloaPfKf3dq4FG2KunRLMjkK9WYF1UvI38FAlHOVRzQMJNelTprf-29f9pccX6xBnivUYzdCd-qrlc2DnoGkmqaEy13YB1aI0RkIrQl1tqjjVvVAmafvaRsGvJXRSSptnTXYNqNTVWIrVn5stEGClfIL4Sr5qUAE9bOnNLJNe"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<h4 class="text-xl font-bold text-white uppercase tracking-tighter">CCTV Command Center</h4>
+</div>
+</div>
+<div class="md:col-span-4 relative group overflow-hidden bg-slate-900 border border-white/5">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Close up of a premium wall-mounted biometric fingerprint scanner with a glowing circular status light in a modern office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCblLV4AMi8x5qhqZy1LJcedYPIm0y9yA8eOTObrA_UKImtx8418OVHMhwmh0JwCAO1OhjPaU-vRNgUF0G9Bl_0Z54df4Jl-RqH6O2RrTf23wSomEjEUW3oHPaWhqEY_S6DX1SnBsp3zKqagyUqoEi2B0bpGizIfzXkOTz_SlJwgdVlJwxlSP8e0oyGzPQU06NZn4MgzUyHK5XMX9nJ9MSbT91oAz-uZWOpy5jBj1eNOyEdA8XetkuV3DfZhidhYqoeS-IdeLl6NjN_"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<h4 class="text-xl font-bold text-white uppercase tracking-tighter">Biometric Integration</h4>
+</div>
+</div>
+<div class="md:col-span-8 relative group overflow-hidden bg-slate-900 border border-white/5">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Detailed view of a high-performance custom-built PC interior with clean cable management and subtle blue lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW9dFQRKPBkK6CMvhXFWlhMnywav-Yuh3rpoXJ8ATaT3TAjM-hfWhedwvALSqESvNko4cmGOGKtDOXM0-LhXcvXD0QYkM8yqifbbCbHOZlN4A60psnEXZExNCt9qjxcY_UNYvKCnhTDGyI0fy_Ikwpu5ka2RCHt48Ye-xG-ifwkD29KHMLXfie02zDyWHOtpj-lnpJV-eYv-A9nvslJU2x5-rsH8ZdiAGROYGlwPdE5KrHkS-dEJzzptlBVtmKAPhBPHKyf_8FOuqb"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-12">
+<div class="transform translate-y-4 group-hover:translate-y-0 transition-transform">
+<span class="text-xs font-bold text-secondary mb-3 block uppercase tracking-[0.3em]">Hardware Engineering</span>
+<h4 class="text-3xl font-bold text-white uppercase font-headline">Custom Gaming Workstations</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-primary-container py-32 text-white overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+<div class="relative">
+<div class="absolute -top-16 -left-16 opacity-5">
+<span class="material-symbols-outlined text-[200px]">format_quote</span>
+</div>
+<h2 class="text-5xl font-extrabold font-headline leading-tight relative z-10 border-l-8 border-secondary pl-10 italic">
+                    "The most professional IT service in Salem. Their cable management is art."
+                </h2>
+<div class="mt-12 flex items-center gap-6">
+<div class="w-16 h-16 bg-white/10 border border-white/20"></div>
+<div>
+<div class="text-xl font-bold uppercase tracking-tight">Rajesh Kumar</div>
+<div class="text-sm text-secondary uppercase font-bold tracking-widest">Manager, R1 BATTERYS</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div class="bg-white/5 backdrop-blur-md p-8 border border-white/10">
+<div class="text-secondary mb-6 flex gap-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-lg italic opacity-90 font-body">"Tamilanda Computers handled our entire CCTV setup for the new warehouse. Prompt and precise."</p>
+</div>
+<div class="bg-white/5 backdrop-blur-md p-8 border border-white/10">
+<div class="text-secondary mb-6 flex gap-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-lg italic opacity-90 font-body">"Their biometric system saved us countless hours on payroll. Highly recommended."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Service Areas -->
+<section class="py-32 px-6 max-w-7xl mx-auto">
+<div class="grid md:grid-cols-3 gap-16 items-start">
+<div class="md:col-span-1 space-y-8">
+<h2 class="text-4xl font-extrabold font-headline text-white uppercase tracking-tighter">Service Coverage</h2>
+<p class="text-on-surface-variant leading-loose">Based in Jalakandapuram, we serve the greater Salem region with dedicated technical support teams.</p>
+<ul class="space-y-6">
+<li class="flex items-center gap-4 font-bold text-white group">
+<span class="material-symbols-outlined text-secondary group-hover:scale-125 transition-transform">location_on</span> Jalakandapuram
+                    </li>
+<li class="flex items-center gap-4 font-bold text-white group">
+<span class="material-symbols-outlined text-secondary group-hover:scale-125 transition-transform">location_on</span> Salem City
+                    </li>
+<li class="flex items-center gap-4 font-bold text-white group">
+<span class="material-symbols-outlined text-secondary group-hover:scale-125 transition-transform">location_on</span> Mettur
+                    </li>
+<li class="flex items-center gap-4 font-bold text-white group">
+<span class="material-symbols-outlined text-secondary group-hover:scale-125 transition-transform">location_on</span> Omalur
+                    </li>
+</ul>
+</div>
+<div class="md:col-span-2 h-[550px] bg-surface-container-high border border-outline/20 overflow-hidden relative grayscale hover:grayscale-0 transition-all duration-700">
+<div class="absolute inset-0 bg-slate-900" data-location="Salem, Tamil Nadu, India">
+<img class="w-full h-full object-cover opacity-60" data-alt="Stylized map view of Salem region in Tamil Nadu with technical blue digital overlay and location markers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOCu0gTApqecdX1bu6EtDrKTJoON89Ama52WEelGStdSHhL0V2WnbfNZNZ6HAhEqpThsg-xquM_w1KdbJdwjm93ANEaAcAtEJFRrvGqNS5M2l7tkqH-enfw5EfkZacoSESkviR3R6YGqmrZiFaVnrPwHNkMh4eS5kXC3eRQvU8JyQ_OBZJeRvXL1ssFnp3qDBNYB94BG4kYZ5ASOfEX78srqa-2k7mk6AQqcSxPhSTcIVx94F85xzvqFTMb8qsnQWt8BqLltkXs8yr"/>
+</div>
+<div class="absolute top-8 right-8 bg-slate-950 border border-primary/40 p-6 shadow-2xl">
+<div class="text-xs font-bold uppercase tracking-[0.2em] text-secondary mb-2">HQ Location</div>
+<div class="text-white font-black text-lg uppercase tracking-tight">Near R1 BATTERYS</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-widest mt-1">Jalakandapuram, Salem</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-slate-950 border-t border-slate-900 py-12 px-8 font-['Manrope'] text-sm tracking-wide uppercase">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto gap-8">
+<div class="text-lg font-bold text-slate-200">Tamilanda Computers</div>
+<div class="flex gap-10">
+<a class="text-slate-500 hover:text-cyan-300 transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors" href="#">Shipping Info</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors" href="#">Contact Us</a>
+</div>
+<div class="text-slate-500 opacity-80 hover:opacity-100 transition-opacity">
+            © 2024 Tamilanda Computers. Secured by Digital Guardian.
+        </div>
+</div>
+<div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-slate-900/50 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-blue-400">shield</span>
+<span class="material-symbols-outlined text-blue-400">verified_user</span>
+</div>
+<div class="flex gap-4">
+<a class="bg-slate-900 px-6 py-3 border border-slate-800 text-blue-400 font-bold hover:bg-slate-800 transition-colors inline-flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-sm">download</span>
+                Download Vcard
+            </a>
+</div>
+</div>
+</footer>
+</body></html>

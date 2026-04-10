@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Inter:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#0D47A1",
+                        "on-primary": "#ffffff",
+                        "secondary": "#00BCD4",
+                        "on-secondary": "#000000",
+                        "background": "#020617",
+                        "on-background": "#f8fafc",
+                        "surface": "#0f172a",
+                        "on-surface": "#f1f5f9",
+                        "surface-variant": "#1e293b",
+                        "on-surface-variant": "#94a3b8",
+                        "outline": "#334155",
+                        "primary-container": "#1e293b",
+                        "on-primary-container": "#60a5fa",
+                        "secondary-container": "#083344",
+                        "on-secondary-container": "#22d3ee",
+                        "error": "#ef4444",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #60a5fa;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(96, 165, 250, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface">
+<!-- TopNavBar (Shared Component COMPONENTS_10) -->
+<nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-xl transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-slate-50 font-headline">
+            Tamilanda Computers
+        </div>
+<div class="hidden md:flex items-center space-x-8 font-headline font-medium tracking-tight">
+<a class="text-slate-400 hover:text-cyan-400 transition-colors" href="#">Systems</a>
+<a class="text-slate-400 hover:text-cyan-400 transition-colors" href="#">Components</a>
+<a class="text-slate-400 hover:text-cyan-400 transition-colors" href="#">Laptops</a>
+<a class="text-blue-400 font-bold border-b-2 border-blue-600 pb-1" href="#">PC Builder</a>
+<a class="text-slate-400 hover:text-cyan-400 transition-colors" href="#">Support</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex gap-3 text-slate-400">
+<span class="material-symbols-outlined cursor-pointer hover:text-cyan-400">shopping_cart</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-cyan-400">account_circle</span>
+</div>
+<button class="bg-blue-600 hover:bg-blue-500 text-white px-5 py-2 rounded font-headline font-bold transition-all active:scale-95">
+                Build PC
+            </button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left Column: Interaction Canvas -->
+<div class="lg:col-span-8 space-y-10">
+<header class="space-y-4">
+<h1 class="text-5xl md:text-6xl font-headline font-extrabold tracking-tight text-white">
+                    Forge Your <span class="text-blue-400">Masterpiece</span>
+</h1>
+<p class="text-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                    Specify your technical requirements and our master technicians will architect a precision-tuned system tailored to your exact workflow.
+                </p>
+</header>
+<div class="space-y-8">
+<!-- Step 1: Purpose -->
+<section class="p-8 bg-surface-variant/50 rounded-xl border border-outline/30">
+<div class="flex items-center gap-3 mb-6">
+<span class="bg-blue-900/50 text-blue-400 px-3 py-1 rounded-lg font-headline font-bold text-sm">01</span>
+<h2 class="text-2xl font-headline font-bold text-slate-100">Primary Usage Case</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<label class="relative group cursor-pointer">
+<input checked="" class="sr-only peer" name="usage" type="radio"/>
+<div class="p-6 rounded-lg bg-surface border border-outline peer-checked:border-blue-500 peer-checked:bg-blue-500/10 transition-all hover:bg-surface-variant">
+<span class="material-symbols-outlined text-blue-400 text-3xl mb-4">sports_esports</span>
+<h3 class="font-headline font-bold text-lg mb-1 text-slate-100">Gaming</h3>
+<p class="text-xs text-on-surface-variant leading-tight">High refresh rates &amp; maximum FPS performance.</p>
+</div>
+</label>
+<label class="relative group cursor-pointer">
+<input class="sr-only peer" name="usage" type="radio"/>
+<div class="p-6 rounded-lg bg-surface border border-outline peer-checked:border-blue-500 peer-checked:bg-blue-500/10 transition-all hover:bg-surface-variant">
+<span class="material-symbols-outlined text-blue-400 text-3xl mb-4">video_settings</span>
+<h3 class="font-headline font-bold text-lg mb-1 text-slate-100">Creative</h3>
+<p class="text-xs text-on-surface-variant leading-tight">Multi-threaded power for 4K video &amp; rendering.</p>
+</div>
+</label>
+<label class="relative group cursor-pointer">
+<input class="sr-only peer" name="usage" type="radio"/>
+<div class="p-6 rounded-lg bg-surface border border-outline peer-checked:border-blue-500 peer-checked:bg-blue-500/10 transition-all hover:bg-surface-variant">
+<span class="material-symbols-outlined text-blue-400 text-3xl mb-4">business_center</span>
+<h3 class="font-headline font-bold text-lg mb-1 text-slate-100">Office</h3>
+<p class="text-xs text-on-surface-variant leading-tight">Ultra-reliable systems for heavy multitasking.</p>
+</div>
+</label>
+</div>
+</section>
+<!-- Step 2: Budget -->
+<section class="p-8 bg-surface rounded-xl border border-outline/30">
+<div class="flex items-center gap-3 mb-6">
+<span class="bg-blue-900/50 text-blue-400 px-3 py-1 rounded-lg font-headline font-bold text-sm">02</span>
+<h2 class="text-2xl font-headline font-bold text-slate-100">Investment Range</h2>
+</div>
+<div class="relative pt-6 px-2">
+<input class="w-full h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-blue-500" max="500000" min="30000" step="5000" type="range" value="85000"/>
+<div class="flex justify-between mt-6 font-headline font-bold">
+<span class="text-slate-500">₹30,000</span>
+<span class="bg-blue-600 text-white px-6 py-2 rounded-lg text-lg shadow-lg shadow-blue-900/20">Current: ₹85,000+</span>
+<span class="text-slate-500">₹5,00,000+</span>
+</div>
+</div>
+</section>
+<!-- Step 3: Specific Preferences -->
+<section class="p-8 bg-surface-variant/50 rounded-xl border border-outline/30">
+<div class="flex items-center gap-3 mb-6">
+<span class="bg-blue-900/50 text-blue-400 px-3 py-1 rounded-lg font-headline font-bold text-sm">03</span>
+<h2 class="text-2xl font-headline font-bold text-slate-100">Technical Preferences</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-headline font-bold text-on-surface-variant uppercase tracking-wider">CPU Brand Preference</label>
+<select class="w-full bg-surface border-outline/50 text-on-surface rounded-lg p-3 focus:ring-2 ring-blue-500 focus:border-transparent">
+<option>No Preference - Best Value</option>
+<option>Intel Core Series</option>
+<option>AMD Ryzen Series</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-headline font-bold text-on-surface-variant uppercase tracking-wider">Aesthetic Theme</label>
+<select class="w-full bg-surface border-outline/50 text-on-surface rounded-lg p-3 focus:ring-2 ring-blue-500 focus:border-transparent">
+<option>Minimalist Black (No RGB)</option>
+<option>Spectrum RGB Lighting</option>
+<option>Pristine White Build</option>
+</select>
+</div>
+<div class="md:col-span-2 space-y-2">
+<label class="text-sm font-headline font-bold text-on-surface-variant uppercase tracking-wider">Additional Requirements</label>
+<textarea class="w-full bg-surface border-outline/50 text-on-surface rounded-lg p-4 focus:ring-2 ring-blue-500 focus:border-transparent placeholder:text-slate-600" placeholder="e.g. Needs 64GB RAM for virtualization, quiet cooling fans, or specific GPU needs..." rows="3"></textarea>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<div class="flex flex-col items-center justify-center pt-6 space-y-4">
+<button class="w-full md:w-auto px-16 py-5 bg-blue-700 hover:bg-blue-600 text-white rounded-xl font-headline font-extrabold text-xl shadow-xl shadow-blue-900/40 hover:scale-[1.02] transition-all active:scale-95 flex items-center justify-center gap-3">
+                        Get a Custom Quote
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<p class="text-sm text-slate-500 font-medium">Free consultation &amp; estimated 24h response time.</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Sidebar -->
+<aside class="lg:col-span-4 space-y-6">
+<div class="sticky top-28 space-y-6">
+<!-- Image Card -->
+<div class="relative rounded-xl overflow-hidden bg-slate-900 h-64 border border-outline/30 group">
+<img alt="high-end pc internal" class="w-full h-full object-cover opacity-60 group-hover:scale-110 transition-transform duration-700" data-alt="extreme close-up of a high-end liquid cooled computer interior with vibrant blue and cyan neon lighting and clean cable management" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7JXoAzAXnXUjoAOd7uQSWz5YVSgONKdrT8l73TOdqgUPQZlwguFpQTMW1mryGvaKyt7OE-Y4BTPB58wDxLMS6HZuytGokeXr2XoDn2Zn00JjAlV6IlDPW-XNaBBtzW9yIqFAWsq1FXX1ZVwnXnL4Wk3XLFAvCqCMR3lRCQLCdVv4zUcgR8soENJBMov9s_AXLYsmsofZUJkufHMnusgP3qawi2iodZzCtooAJzhf_r1zqCYFmwx2vn_VFcq6HYHCjHP-oiIeTf2fL"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent flex items-end p-6">
+<h3 class="text-white font-headline font-extrabold text-2xl leading-tight">Master-Level Craftsmanship</h3>
+</div>
+</div>
+<!-- Trust Cards -->
+<div class="bg-surface-variant/30 rounded-xl p-6 space-y-6 border border-outline/20">
+<div class="flex gap-4">
+<div class="bg-blue-500/10 p-3 rounded-lg h-fit border border-blue-500/30">
+<span class="material-symbols-outlined text-blue-400" data-weight="fill">verified_user</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-lg text-slate-100">Lifetime Support</h4>
+<p class="text-sm text-on-surface-variant">We don't just build it; we maintain it. Priority technical support for every custom build.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="bg-blue-500/10 p-3 rounded-lg h-fit border border-blue-500/30">
+<span class="material-symbols-outlined text-blue-400" data-weight="fill">speed</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-lg text-slate-100">Stress-Tested</h4>
+<p class="text-sm text-on-surface-variant">48-hour burn-in testing to ensure 100% stability under maximum thermal load.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="bg-blue-500/10 p-3 rounded-lg h-fit border border-blue-500/30">
+<span class="material-symbols-outlined text-blue-400" data-weight="fill">workspace_premium</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-lg text-slate-100">Component Warranty</h4>
+<p class="text-sm text-on-surface-variant">Individual manufacturer warranties + 1 year Tamilanda local service warranty.</p>
+</div>
+</div>
+</div>
+<!-- Local Presence Map Placeholder -->
+<div class="bg-surface rounded-xl p-4 border border-outline/30">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-blue-400">location_on</span>
+<span class="font-headline font-bold text-slate-100">Visit our Showroom</span>
+</div>
+<div class="rounded-lg overflow-hidden h-40 bg-slate-800 grayscale">
+<img alt="showroom location" class="w-full h-full object-cover opacity-70" data-alt="modern tech showroom interior with minimalist displays of high-end computers and networking gear in bright daylight" data-location="Jalakandapuram, Salem" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-ODCEofWb7-EuOJ2QeyHExVsMhJ6ZKFyNssZUDHyxXghDnNDfkSf1y43GEqLzWkcfIWlfmnbz-yRat_c4z3ZIuzsejLs48hMdwUAPyuzoF49cJB5Lt9cxNKCFv4S7UGx_rPBA6FhEs2H9Vl6XqQYjwvjfmuoUgirzjWpyKRiy4plyPCTih7GyklKi-2Eh7AA0j8Drtygzrs_W1PTCvSWLXHnPcQ-OhfLhYSYXfSS2hvdX4YlIge_bWBMKNpza6JhqN6ebklyDDLKF"/>
+</div>
+<p class="mt-3 text-xs text-on-surface-variant leading-relaxed">
+                        Near R1 BATTERYS, Jalakandapuram.<br/>Experience the hardware in person before you build.
+                    </p>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer (Shared Component COMPONENTS_10) -->
+<footer class="bg-slate-950 w-full py-12 px-8 border-t border-slate-900">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto gap-6">
+<div class="flex flex-col md:flex-row items-center gap-8">
+<div class="text-lg font-bold text-slate-200 font-headline">Tamilanda Computers</div>
+<div class="flex gap-6 font-['Manrope'] text-sm tracking-wide uppercase">
+<a class="text-slate-500 hover:text-cyan-300 transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors" href="#">Shipping Info</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors" href="#">Contact Us</a>
+</div>
+</div>
+<div class="text-slate-500 font-['Manrope'] text-sm tracking-wide opacity-80">
+            © 2024 Tamilanda Computers. Secured by Digital Guardian.
+        </div>
+</div>
+</footer>
+</body></html>

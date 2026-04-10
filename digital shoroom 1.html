@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tamilanda Computers | Digital Showroom</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"error-container": "#93000a", "on-primary": "#002d6f", "on-tertiary": "#263238", tertiary: "#bbc8d0", "surface-bright": "#363a3b", "on-error-container": "#ffdad6", "secondary-fixed": "#a8edff", "on-tertiary-fixed-variant": "#3c494f", "outline-variant": "#434652", "on-secondary-container": "#004450", outline: "#8d909d", "primary-fixed": "#d9e2ff", "surface-variant": "#323537", "tertiary-container": "#424e54", "on-tertiary-container": "#b2bfc6", secondary: "#49d7f4", "secondary-fixed-dim": "#49d7f4", "inverse-surface": "#e0e3e5", "on-error": "#690005", "on-secondary": "#00363f", "surface-container-high": "#272a2c", "inverse-primary": "#2b5bb5", "surface-tint": "#b0c6ff", background: "#101415", "surface-dim": "#101415", "on-primary-fixed-variant": "#00429c", "on-secondary-fixed-variant": "#004e5b", "surface-container-low": "#191c1e", "primary-fixed-dim": "#b0c6ff", "on-secondary-fixed": "#001f26", "on-primary-fixed": "#001945", primary: "#b0c6ff", error: "#ffb4ab", "secondary-container": "#03b9d5", "surface-container-highest": "#323537", "on-background": "#e0e3e5", "on-primary-container": "#a1bbff", "surface-container": "#1d2022", "tertiary-fixed-dim": "#bbc8d0", "inverse-on-surface": "#2d3133", "primary-container": "#0d47a1", "on-surface": "#e0e3e5", surface: "#101415", "surface-container-lowest": "#0b0f10", "tertiary-fixed": "#d7e4ec", "on-tertiary-fixed": "#111d23", "on-surface-variant": "#c3c6d4"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}, fontFamily: {headline: ["Manrope"], body: ["Inter"], label: ["Inter"], display: "Manrope"}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(247, 249, 251, 0.8);
+            backdrop-filter: blur(12px);
+        }
+        .product-card-shadow {
+            box-shadow: 0 12px 40px -12px rgba(25, 28, 30, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Shared TopNavBar (Immutable Structure) -->
+<div class="relative flex h-auto w-full flex-col bg-slate-50 group/design-root overflow-x-hidden" style='font-family: Manrope, "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[1200px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e7ecf3] px-4 md:px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-[#0d131b]">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#0d131b] text-lg font-bold leading-tight tracking-[-0.015em]">Tamilanda Computers</h2>
+</div>
+<div class="hidden lg:flex items-center gap-9">
+<a class="text-[#0d131b] text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">CCTV Kits</a>
+<a class="text-[#0d131b] text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Laptops</a>
+<a class="text-[#0d131b] text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Desktops</a>
+<a class="text-[#0d131b] text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Networking</a>
+</div>
+</div>
+<div class="flex flex-1 justify-end gap-4 md:gap-8">
+<label class="hidden md:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded h-full">
+<div class="text-[#4c6b9a] flex border-none bg-[#e7ecf3] items-center justify-center pl-4 rounded-l border-r-0" data-icon="MagnifyingGlass">
+<svg fill="currentColor" height="24px" viewbox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded text-[#0d131b] focus:outline-0 focus:ring-0 border-none bg-[#e7ecf3] focus:border-none h-full placeholder:text-[#4c6b9a] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search" value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded h-10 bg-[#e7ecf3] text-[#0d131b] gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<div class="text-[#0d131b]" data-icon="ShoppingCart">
+<svg fill="currentColor" height="20px" viewbox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M222.14,58.87A8,8,0,0,0,216,56H54.68L49.79,29.14A16,16,0,0,0,34.05,16H16a8,8,0,0,0,0,16h18L59.56,172.29a24,24,0,0,0,5.33,11.27,28,28,0,1,0,44.4,8.44h45.42A27.75,27.75,0,0,0,152,204a28,28,0,1,0,28-28H83.17a8,8,0,0,1-7.87-6.57L72.13,152h116a24,24,0,0,0,23.61-19.71l12.16-66.86A8,8,0,0,0,222.14,58.87ZM96,204a12,12,0,1,1-12-12A12,12,0,0,1,96,204Zm96,0a12,12,0,1,1-12-12A12,12,0,0,1,192,204Zm4-74.57A8,8,0,0,1,188.1,136H69.22L57.59,72H206.41Z"></path>
+</svg>
+</div>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded h-10 bg-[#e7ecf3] text-[#0d131b] gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<div class="text-[#0d131b]" data-icon="User">
+<svg fill="currentColor" height="20px" viewbox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"></path>
+</svg>
+</div>
+</button>
+</div>
+</div>
+</header>
+</div>
+</div>
+</div>
+</div>
+<main class="max-w-[1200px] mx-auto px-4 md:px-10 pb-20">
+<!-- Hero Section -->
+<section class="relative py-12 mb-10 overflow-hidden rounded-xl bg-gradient-to-br from-primary to-primary-container text-on-primary">
+<div class="relative z-10 px-8 md:px-16 flex flex-col md:flex-row items-center gap-10">
+<div class="flex-1">
+<h1 class="font-headline text-4xl md:text-5xl font-extrabold leading-tight tracking-tight mb-6">
+                        Secure Your Space with <br/><span class="text-secondary-fixed">Precision Tech</span>
+</h1>
+<p class="text-lg opacity-90 max-w-xl mb-8 leading-relaxed font-body">
+                        From world-class CCTV surveillance to high-performance computing, we provide the hardware that powers your security and productivity.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-lg font-bold hover:brightness-110 transition-all flex items-center gap-2">
+                            Explore Catalog
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-lg font-bold hover:bg-white/20 transition-all">
+                            Request Consultation
+                        </button>
+</div>
+</div>
+<div class="flex-1 hidden lg:block">
+<img alt="CCTV Camera Macro" class="rounded-xl shadow-2xl rotate-3 scale-110 border-4 border-white/10" data-alt="Close-up macro shot of a sleek modern security camera lens with metallic housing and subtle lens flares, professional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUdUJ5wp21S_ZAEx8vxOmt4aGf51R3DUwd7t3rJegchtwh8xfpsJRdkrRiDSYB48wkibX-gfz-XbmrwRdMRSpnObsDrEo_GJFCCGvMZAwEfyBv2nUSZj-E8iKGLVM0HFeuoW3_EqdFQ3bxWAnD-31GSWlPh3oT6A-9hXD1XdOelJlqeaOgXCYCjas9qCOaPkzzjGkj8TJbUburI157RV_XUY51FCfvPr_5eNqx9X2cqkwfvin7okSJqSkgLCGbiTgZnpisB_swZFxu"/>
+</div>
+</div>
+<!-- Atmospheric background element -->
+<div class="absolute -bottom-24 -right-24 w-96 h-96 bg-secondary-fixed-dim/20 rounded-full blur-[100px]"></div>
+</section>
+<!-- Category Filter -->
+<section class="mb-12">
+<div class="flex overflow-x-auto pb-4 gap-4 scrollbar-hide">
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-primary text-on-primary font-bold shadow-md">All Products</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-semibold hover:bg-surface-container-highest transition-colors">CCTV Kits</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-semibold hover:bg-surface-container-highest transition-colors">Laptops</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-semibold hover:bg-surface-container-highest transition-colors">Desktop PCs</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-semibold hover:bg-surface-container-highest transition-colors">Networking Gear</button>
+</div>
+</section>
+<!-- Product Grid -->
+<section>
+<div class="flex items-center justify-between mb-8">
+<h2 class="font-headline text-2xl font-bold">Featured Digital Showroom</h2>
+<div class="flex items-center gap-2 text-secondary font-semibold cursor-pointer">
+                    Sort by: Latest <span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+<!-- Product 1 -->
+<div class="group bg-surface-container-lowest rounded-xl product-card-shadow overflow-hidden flex flex-col transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="High-end security camera kit including multiple domes and a central recording unit on a clean gray surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt5kc56NdfxFP9MOWb6azpv-rUjRj3JkUntBh6tJuHhYPoeT1RQOfV7fo2KEd85NhkQq9aSgh95hi8wYbqAdZGE9glVLUNEXSDbRVUs92oJxJLksN_QDG1UhMhm2bJE_-iPycvajXd0fspvPorfCdsVbE3heB2tLtsXOQcGiEjj1IXlkLbHqWLov1c1arQbJktRsOuJKV1juY3DeGrwspZ5b-QmRBZoVo_6_MMl_kg-GYiT_wSq-PhOtHnGv5KCBiK569tPOYZEXaz"/>
+<span class="absolute top-4 left-4 bg-secondary text-on-secondary text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Top Seller</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="font-headline text-lg font-bold mb-2 text-on-surface group-hover:text-primary transition-colors">4-Camera CCTV Bundle</h3>
+<p class="text-sm text-on-surface-variant mb-4 flex-1">Complete security solution with 4 Night-Vision Cameras, 1TB HDD, and remote mobile access setup.</p>
+<div class="mt-auto">
+<div class="flex items-end gap-2 mb-4">
+<span class="text-2xl font-extrabold text-primary">₹39,999</span>
+<span class="text-sm text-on-surface-variant line-through mb-1">₹45,000</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 bg-surface-container-high text-on-surface font-bold py-2 rounded-lg hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-[20px]">info</span>
+                                    Specs
+                                </button>
+<button class="flex items-center justify-center gap-2 bg-secondary-container text-on-secondary-container font-bold py-2 rounded-lg hover:brightness-105 transition-all">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                                    Inquire
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group bg-surface-container-lowest rounded-xl product-card-shadow overflow-hidden flex flex-col transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Modern sleek laptop on a minimal wooden desk with soft cinematic lighting and bokeh background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrXucyty7Kf2JVh9eGFr-Htq2O-RDPISMuKHpFMR-6ogNRh9OYaysNgjMQHTMWC7I7geEcioV3UoD_FzKnV5XEUwe806H69UVnlwGDJ8p6dHaRNYh0iQ4V0Bu7JyQSd23qrhuBsibWF1i8oEjlZuK1oeFXjKnWDX7dA8uyl3VjIvUpbhIr7H9kwIVal-e2BMGS96HYLc4V-_Axk1Cg-aY8foHLibvLUxZ7Qh8e0d4fj7YPKIal1QISPv15eFn7RD2k_-bn1b-c7sYu"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="font-headline text-lg font-bold mb-2 text-on-surface group-hover:text-primary transition-colors">Dell Latitude Workstation</h3>
+<p class="text-sm text-on-surface-variant mb-4 flex-1">Intel Core i5 (12th Gen), 16GB RAM, 512GB NVMe SSD. Perfect for professional workflows.</p>
+<div class="mt-auto">
+<div class="flex items-end gap-2 mb-4">
+<span class="text-2xl font-extrabold text-primary">₹52,499</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 bg-surface-container-high text-on-surface font-bold py-2 rounded-lg hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-[20px]">info</span>
+                                    Specs
+                                </button>
+<button class="flex items-center justify-center gap-2 bg-secondary-container text-on-secondary-container font-bold py-2 rounded-lg hover:brightness-105 transition-all">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                                    Inquire
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group bg-surface-container-lowest rounded-xl product-card-shadow overflow-hidden flex flex-col transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Interior of a high-performance gaming PC with vibrant RGB lighting and water cooling system, dark aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAxDs8Fte51CCzoT36VBqax6vEVitk-dlLoWOr7FCbg052sSdF4hdmpzyAiUlzUD3J1KqlWP7B2tzu1mjlChQoGjfLPAlOsl9kwSGbk8GMWXHuoTF7y2JUJ_A03iPstSPWYuQGa6EszMrokRZRR81MtcPD0jsJaW1v1pE8izm5coIlWRqlZSUt6S1CP2cyGnhz8byrdgWuhKe-ER8LQ8m2Q7Loo43U-Iw6jxZF3w9dTc7MMZOll3SgoxcnaEtAx848pb72JdTLqOQO"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="font-headline text-lg font-bold mb-2 text-on-surface group-hover:text-primary transition-colors">Custom Gaming Beast</h3>
+<p class="text-sm text-on-surface-variant mb-4 flex-1">Ryzen 7, RTX 3060 12GB, 32GB DDR4, ARGB Liquid Cooling. Built for performance.</p>
+<div class="mt-auto">
+<div class="flex items-end gap-2 mb-4">
+<span class="text-2xl font-extrabold text-primary">₹88,900</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 bg-surface-container-high text-on-surface font-bold py-2 rounded-lg hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-[20px]">info</span>
+                                    Specs
+                                </button>
+<button class="flex items-center justify-center gap-2 bg-secondary-container text-on-secondary-container font-bold py-2 rounded-lg hover:brightness-105 transition-all">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                                    Inquire
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group bg-surface-container-lowest rounded-xl product-card-shadow overflow-hidden flex flex-col transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="High-performance dual-band WiFi 6 router with multiple antennas, professional product photography on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBibNPJ9b95lAjRmcPgq9DqIW5MwmQ0ez3J85LDPfA-8hVix4VyjgjfflLzlUDERBKhxfO4aMIIkyCAOqfYdLVn5v8UicqY6pufdY1T81eBm3aOZ_HhyQIA4qV_RMxB8Zz27-KDDQg7-0I-Mdqy5JHrH8dudMKcMZ3X3Vu-3wB9CaSNowZvz3bJxH3Zd1I9yJijjcTwp1iPCo_pJ3VPKS5-8xYAGT2o_Xn0YziVK4LXJKAoqmpMfm9IryCZV7Dg2X_nRhEmmkjFwL8l"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="font-headline text-lg font-bold mb-2 text-on-surface group-hover:text-primary transition-colors">Enterprise WiFi 6 Router</h3>
+<p class="text-sm text-on-surface-variant mb-4 flex-1">AX3000 Dual-Band, 3000Mbps speed, support for 100+ devices simultaneously.</p>
+<div class="mt-auto">
+<div class="flex items-end gap-2 mb-4">
+<span class="text-2xl font-extrabold text-primary">₹8,499</span>
+<span class="text-sm text-on-surface-variant line-through mb-1">₹11,000</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 bg-surface-container-high text-on-surface font-bold py-2 rounded-lg hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-[20px]">info</span>
+                                    Specs
+                                </button>
+<button class="flex items-center justify-center gap-2 bg-secondary-container text-on-secondary-container font-bold py-2 rounded-lg hover:brightness-105 transition-all">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                                    Inquire
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product 5 -->
+<div class="group bg-surface-container-lowest rounded-xl product-card-shadow overflow-hidden flex flex-col transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Professional network switch in a server rack with blue glowing status lights and organized Ethernet cabling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFw9wWxaX6iuNmcu_eGmHPC5kBZ-8M3DVEMHaKOAEF91u_jM4dtEEtJCQwFMse8Uji1wjoYnFpsIcw1o5y8ave3o-zFPqE3LhhtBPXPI0mPG_T1SkzUoNtIYbkJe2Pw2xJAfGRUe2WKh0zPXuqrc2ZqJFacigW6imKWhTZsRBxIxEj6Z5DyP_26f7iBBFq9PG8qzbqH97swgQmZ0CgmONRtLXtyDaRhgUVSnIoxOxXe2_GTBRjBmON6kGPVDfddfNtFzvq9316TuLx"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="font-headline text-lg font-bold mb-2 text-on-surface group-hover:text-primary transition-colors">24-Port Gigabit Switch</h3>
+<p class="text-sm text-on-surface-variant mb-4 flex-1">Managed L2+ Switch, 4 SFP slots, rack-mountable, energy-efficient design.</p>
+<div class="mt-auto">
+<div class="flex items-end gap-2 mb-4">
+<span class="text-2xl font-extrabold text-primary">₹14,200</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 bg-surface-container-high text-on-surface font-bold py-2 rounded-lg hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-[20px]">info</span>
+                                    Specs
+                                </button>
+<button class="flex items-center justify-center gap-2 bg-secondary-container text-on-secondary-container font-bold py-2 rounded-lg hover:brightness-105 transition-all">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                                    Inquire
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product 6 -->
+<div class="group bg-surface-container-lowest rounded-xl product-card-shadow overflow-hidden flex flex-col transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close-up of high-quality laptop keys and trackpad with premium metallic finish and soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9nt2YPvFo5UOSKOZVJzK6msUmx7G68IXHoPHOBcfxa74OJzJoPOo9zxMTCEQgIz8jDU4KqxmUIRnGNoHpJ2qUOyCIFN7sLcuPn9Mn4iM0WbuczS0KwA5ymeC_nhE4LRbMec63Hy4d9fRuYY9hfGTe4jB5yRoBXxPEw4d4p4l2dnzw_Qeq3ci-m3_1s68vZSH7XtXuwj7-XatGOG1nTK-5897AIV5mp29iiYVPZfKQs7wX-Xifo4VyQCBTD20GHvpmrRBM1yBeJfQP"/>
+<span class="absolute top-4 left-4 bg-error text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">On Sale</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="font-headline text-lg font-bold mb-2 text-on-surface group-hover:text-primary transition-colors">Premium Ultrabook Z3</h3>
+<p class="text-sm text-on-surface-variant mb-4 flex-1">Ultra-thin, 14" 4K Display, Core i7, 1TB SSD. Battery life up to 18 hours.</p>
+<div class="mt-auto">
+<div class="flex items-end gap-2 mb-4">
+<span class="text-2xl font-extrabold text-primary">₹74,999</span>
+<span class="text-sm text-on-surface-variant line-through mb-1">₹85,000</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 bg-surface-container-high text-on-surface font-bold py-2 rounded-lg hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-[20px]">info</span>
+                                    Specs
+                                </button>
+<button class="flex items-center justify-center gap-2 bg-secondary-container text-on-secondary-container font-bold py-2 rounded-lg hover:brightness-105 transition-all">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                                    Inquire
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product 7 -->
+<div class="group bg-surface-container-lowest rounded-xl product-card-shadow overflow-hidden flex flex-col transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Modern all-in-one desktop computer on a clean office desk with plant and morning sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCT5qHKc4cVXTvQ9uZk5drTOjIYxz9Ah47gjA0WDkJegqjXHrJy4F1tnLKNEXtlv7yJB0AoUnGTe0t5e0NDyMJtODw_2CQDVNs-FUfkKk4jKDRjZzBfsa5ICxioDiFgrV9IOxKsimC4uFSYOi0FfwiwSMVHYHoLuPrs5UGPbZ_zaXKzrx9eTixgKy5Lbaj_ia8vKc2rsPyIEENxp4-z9Tt0gaetvQgWVw-FIbz6s6-uTrALPt6cy9JuIY9cjl6wRg2d4bDX0vYX2Vx5"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="font-headline text-lg font-bold mb-2 text-on-surface group-hover:text-primary transition-colors">Business All-in-One</h3>
+<p class="text-sm text-on-surface-variant mb-4 flex-1">27" Full HD Display, integrated speakers &amp; webcam. Perfect for front-office reception.</p>
+<div class="mt-auto">
+<div class="flex items-end gap-2 mb-4">
+<span class="text-2xl font-extrabold text-primary">₹46,500</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 bg-surface-container-high text-on-surface font-bold py-2 rounded-lg hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-[20px]">info</span>
+                                    Specs
+                                </button>
+<button class="flex items-center justify-center gap-2 bg-secondary-container text-on-secondary-container font-bold py-2 rounded-lg hover:brightness-105 transition-all">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                                    Inquire
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product 8 -->
+<div class="group bg-surface-container-lowest rounded-xl product-card-shadow overflow-hidden flex flex-col transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Compact wireless IP camera with futuristic white design and blue LED status ring, minimalist interior setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDttgah_IrZMPV2kq3bANytTde5-YhVtsjcMwYvBRUd83IsZneluLJQSjPhg14Du8lI39NTq6LY4a1_MFE0otjvRgqY1xhJsqqcAFO6FS8j6FVsnaRKX0WBB1KBv6sAw9TBhH7zQ9S1KpWCYjMA8cezmXjBNMBh60Gt63AyjN_ajtZKyBuhVkqYl93cqLgE6wOWL4ngM1tHrKA8OdluW-m0KN9FiVjM9cr77XZSHs9LGBHzuFKU4z68iraTgWH1Q2te8yLAIN69OCx2"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="font-headline text-lg font-bold mb-2 text-on-surface group-hover:text-primary transition-colors">Smart WiFi PTZ Camera</h3>
+<p class="text-sm text-on-surface-variant mb-4 flex-1">360-degree rotation, 2-way audio, motion detection alerts to your phone. Plug &amp; play.</p>
+<div class="mt-auto">
+<div class="flex items-end gap-2 mb-4">
+<span class="text-2xl font-extrabold text-primary">₹3,200</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 bg-surface-container-high text-on-surface font-bold py-2 rounded-lg hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-[20px]">info</span>
+                                    Specs
+                                </button>
+<button class="flex items-center justify-center gap-2 bg-secondary-container text-on-secondary-container font-bold py-2 rounded-lg hover:brightness-105 transition-all">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                                    Inquire
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / CTA -->
+<section class="mt-24 bg-surface-container-low rounded-2xl p-10 md:p-20 text-center border border-outline-variant/15">
+<h2 class="font-headline text-3xl font-bold mb-6">Need a custom technical setup?</h2>
+<p class="text-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">
+                Our technicians are ready to design a tailored security or IT infrastructure for your home or business. Get a free quote today.
+            </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-lg font-bold flex items-center justify-center gap-2 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">call</span>
+                    Call for Quote
+                </button>
+<button class="bg-surface-container-lowest text-on-surface border border-outline-variant px-10 py-4 rounded-lg font-bold flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">description</span>
+                    Request Specs
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white border-t border-outline-variant/30 py-16">
+<div class="max-w-[1200px] mx-auto px-4 md:px-10 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 text-primary mb-6">
+<div class="size-6">
+<svg fill="currentColor" viewbox="0 0 48 48">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z"></path>
+</svg>
+</div>
+<span class="font-headline font-bold text-lg text-on-surface">Tamilanda Computers</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                    Premium technology partner specializing in high-security CCTV solutions and professional computing hardware.
+                </p>
+</div>
+<div>
+<h4 class="font-headline font-bold mb-6 text-on-surface">Categories</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">CCTV Kits</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Laptops &amp; PC</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Networking Gear</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Accessories</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline font-bold mb-6 text-on-surface">Support</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Technical Support</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Installation Service</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Warranty Claim</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline font-bold mb-6 text-on-surface">Connect</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:bg-secondary-container transition-colors" href="#">
+<span class="material-symbols-outlined text-on-surface">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:bg-secondary-container transition-colors" href="#">
+<span class="material-symbols-outlined text-on-surface">phone</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:bg-secondary-container transition-colors" href="#">
+<span class="material-symbols-outlined text-on-surface">mail</span>
+</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-4 md:px-10 mt-16 pt-8 border-t border-outline-variant/30 text-center text-xs text-on-surface-variant">
+            © 2024 Tamilanda Computers. All Rights Reserved.
+        </div>
+</footer>
+</body></html>
